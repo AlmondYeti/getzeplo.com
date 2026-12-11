@@ -18,9 +18,9 @@ body{margin:0;background:var(--ink);color:var(--paper);font:400 1.0625rem/1.6 So
 a{color:inherit}
 :focus-visible{outline:3px solid var(--lime);outline-offset:3px}
 .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
-header{padding:28px 0}
+header.wrap{padding-block:28px}
 header svg{height:30px;width:auto;display:block}
-.hero{display:grid;gap:40px;padding:48px 0 80px;align-items:center}
+.hero{display:grid;gap:40px;padding-block:48px 80px;align-items:center}
 h1{font-size:clamp(2.5rem,7vw,4.75rem);line-height:1.04;letter-spacing:-.03em;font-weight:700;margin:0 0 24px}
 .lede{font-size:1.2rem;color:var(--mute);max-width:34ch;margin:0 0 36px}
 form{display:flex;flex-wrap:wrap;gap:12px;max-width:480px}
@@ -50,7 +50,7 @@ footer nav{display:flex;gap:24px}
 footer a{text-decoration:none}
 footer a:hover{color:var(--lime)}
 @media (min-width:820px){
- .hero{grid-template-columns:1.25fr .75fr;padding:72px 0 112px}
+ .hero{grid-template-columns:1.25fr .75fr;padding-block:72px 112px}
  .trail{justify-self:end}
  dl{grid-template-columns:1fr 1fr}
 }
