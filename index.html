@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zeplo: find your activity crew</title>
+<meta name="description" content="Zeplo helps you find people nearby to run, hike, ski, golf, and train with. Launching in 2027. Join the early list.">
+<meta name="theme-color" content="#0B0F0C">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1024 1024'%3E%3Crect width='1024' height='1024' fill='%230B0F0C'/%3E%3Cpath d='M300 330H724L300 694H724' fill='none' stroke='%23C6F432' stroke-width='84' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='300' cy='330' r='72' fill='%23C6F432'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&display=swap">
+<style>
+:root{--ink:#0B0F0C;--lime:#C6F432;--paper:#EEF2EA;--mute:#9AA399;--line:#252C26;--field:#151B16}
+*{box-sizing:border-box}
+html{color-scheme:dark}
+body{margin:0;background:var(--ink);color:var(--paper);font:400 1.0625rem/1.6 Sora,system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--lime);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+header{padding:28px 0}
+header svg{height:30px;width:auto;display:block}
+.hero{display:grid;gap:40px;padding:48px 0 80px;align-items:center}
+h1{font-size:clamp(2.5rem,7vw,4.75rem);line-height:1.04;letter-spacing:-.03em;font-weight:700;margin:0 0 24px}
+.lede{font-size:1.2rem;color:var(--mute);max-width:34ch;margin:0 0 36px}
+form{display:flex;flex-wrap:wrap;gap:12px;max-width:480px}
+label{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+input[type=email]{flex:1 1 240px;min-height:52px;padding:0 18px;border-radius:12px;border:1.5px solid #333D34;background:var(--field);color:var(--paper);font:inherit}
+input::placeholder{color:#6F786E}
+button{min-height:52px;padding:0 26px;border:0;border-radius:12px;background:var(--lime);color:var(--ink);font:700 1rem Sora,system-ui,sans-serif;cursor:pointer}
+button:hover{background:#D6FF4F}
+.fine{flex-basis:100%;margin:4px 0 0;font-size:.875rem;color:var(--mute)}
+.trail{width:min(100%,360px);justify-self:start}
+.trail path{fill:none;stroke:var(--lime);stroke-width:40;stroke-linecap:round;stroke-linejoin:round}
+.trail circle{fill:var(--lime)}
+@media (prefers-reduced-motion:no-preference){
+ .trail path{stroke-dasharray:1;stroke-dashoffset:1;animation:draw 1.8s .3s cubic-bezier(.6,.05,.25,1) forwards}
+ .trail circle{transform-origin:80px 100px;animation:pop .4s ease-out both}
+}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes pop{from{transform:scale(0)}to{transform:scale(1)}}
+.what{border-top:1px solid var(--line);padding:64px 0}
+h2{font-size:1.75rem;letter-spacing:-.02em;margin:0 0 40px}
+dl{display:grid;gap:36px 56px;margin:0}
+dt{font-weight:600;font-size:1.125rem;margin-bottom:6px}
+dd{margin:0;color:var(--mute);max-width:42ch}
+footer{border-top:1px solid var(--line);padding:32px 0 48px;color:var(--mute);font-size:.9375rem}
+footer .wrap{display:flex;flex-wrap:wrap;gap:16px 32px;justify-content:space-between}
+footer nav{display:flex;gap:24px}
+footer a{text-decoration:none}
+footer a:hover{color:var(--lime)}
+@media (min-width:820px){
+ .hero{grid-template-columns:1.25fr .75fr;padding:72px 0 112px}
+ .trail{justify-self:end}
+ dl{grid-template-columns:1fr 1fr}
+}
+</style>
+</head>
+<body>
+<header class="wrap">
+ <svg viewBox="0 0 490 200" role="img" aria-label="zeplo" xmlns="http://www.w3.org/2000/svg"><g fill="none" stroke="#C6F432" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"><path d="M20 45H100L20 125H100"/><path d="M130 85H210A40 40 0 1 0 198 113"/><path d="M242 45V175"/><circle cx="282" cy="85" r="40"/><path d="M352 15V125"/><circle cx="422" cy="85" r="40"/></g><circle cx="20" cy="45" r="12" fill="#C6F432"/></svg>
+</header>
+
+<main>
+ <section class="wrap hero">
+  <div>
+   <h1>Find your activity crew.</h1>
+   <p class="lede">Zeplo matches you with people nearby who want to run, hike, ski, golf, or train. Launching in 2027.</p>
+   <!-- Replace YOUR_FORM_ID with your Formspree (or similar) form ID so signups reach your inbox. -->
+   <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+    <label for="email">Email address</label>
+    <input id="email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required>
+    <button type="submit">Join the early list</button>
+    <p class="fine">One email when Zeplo launches. Nothing else.</p>
+   </form>
+  </div>
+  <svg class="trail" viewBox="0 0 400 400" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+   <path pathLength="1" d="M80 100H320L80 300H320"/>
+   <circle cx="80" cy="100" r="36"/>
+  </svg>
+ </section>
+
+ <section class="what">
+  <div class="wrap">
+   <h2>What you can do with Zeplo</h2>
+   <dl>
+    <div><dt>Find partners</dt><dd>Swipe to meet people near you who do what you do, at your level. It’s for activity friends, not dating.</dd></div>
+    <div><dt>Compete</dt><dd>Climb city, state, and global leaderboards, or challenge someone close to your stats.</dd></div>
+    <div><dt>Show up together</dt><dd>Join group runs, community breakfasts, and local events.</dd></div>
+    <div><dt>Give back</dt><dd>Take part in fundraisers that help kids and communities get active.</dd></div>
+   </dl>
+  </div>
+ </section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <span>© 2026 Zeplo</span>
+  <nav aria-label="Social">
+   <a href="https://www.instagram.com/getzeplo">Instagram</a>
+   <a href="https://www.tiktok.com/@getzeplo">TikTok</a>
+   <a href="https://www.youtube.com/@getzeplo">YouTube</a>
+  </nav>
+ </div>
+</footer>
+</body>
+</html>
